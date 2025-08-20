@@ -6,17 +6,15 @@
 
 :root {
   font-family: "Open Sans", sans-serif;
-  font-weight: 400; /* Peso da fonte padrão */
 }
 
 body {
   background-color: #F5F4F0;
-  color: #1B1B1B; /* Define uma cor de texto padrão */
 }
 
 #page {
-  width: 1120px;
-  margin: 88px auto 80px;
+  margin: 88px;
+  padding: 88px 80px auto 80px;
 }
 
 h1 {
@@ -26,6 +24,7 @@ h1 {
 }
 
 h2 {
+  color: #1B1B1B;
   font-size: 32px;
   font-weight: bold;
 }
@@ -33,6 +32,12 @@ h2 {
 h3 {
   font-size: 28px;
   font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  color: #333333;
+  font-weight: 400;
 }
 
 .headline {
@@ -47,7 +52,7 @@ h3 {
   margin-top: 8px;
 }
 
-.img-1 {
+.busan {
   display: block;
   width: 100%;
   border-radius: 28px;
@@ -68,4 +73,27 @@ h3 {
   height: 1px;
   margin: 36px 0;
   background-color: #d9d9d9;
+}
+
+main {
+  margin-top: 64px;
+}
+
+main .headline {
+  margin-bottom: 2px;
+}
+
+main h2 {
+  margin-bottom: 8px;
+}
+
+main p {
+  margin-bottom: 64px;
+}
+
+.haedong img{
+  display: block;
+  width: 100%;
+  border-radius: 28px;
+  margin-top: 44px;
 }
