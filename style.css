@@ -11,6 +11,12 @@
 body {
   background-color: #F5F4F0;
 }
+/* 
+.bg-color {
+  background-color: #F5F4F0;
+  border-top-right-radius: 28px;
+  border-top-left-radius: 28px;
+} */
 
 #page {
   margin: 88px;
@@ -68,6 +74,15 @@ p {
   margin-top: 24px;
 }
 
+.description {
+  font-size: 16px;
+  line-height: 22px;
+  font-style: italic;
+  text-align: center;
+  color: #333333;
+  margin-top: 24px;
+}
+
 .divider {
   width: 100%;
   height: 1px;
@@ -91,9 +106,123 @@ main p {
   margin-bottom: 64px;
 }
 
+ul li::marker {
+  color: #333333;
+}
+
 .haedong img{
   display: block;
   width: 100%;
   border-radius: 28px;
-  margin-top: 44px;
+  margin-top: 64px;
+}
+
+.haedong ol {
+  font-weight: bold;
+  font-size: 28px;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.haedong p {
+  margin-left: -40px;
+  margin-bottom: 4px;
+}
+
+.haedong p + p {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.haedong ul {
+  font-size: 16px;
+  margin-left: -20px;
+  color: #0C51A7;
+  list-style-type: disc;
+}
+
+.beomeo-sa img{
+  display: block;
+  width: 100%;
+  border-radius: 28px;
+  margin-top: 48px;
+}
+
+.beomeo-sa ol {
+  font-weight: bold;
+  font-size: 28px;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.beomeo-sa p {
+  margin-left: -40px;
+  margin-bottom: 4px;
+}
+
+.beomeo-sa p + p {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.beomeo-sa ul {
+  font-size: 16px;
+  margin-left: -20px;
+  color: #0C51A7;
+  list-style-type: disc;
+}
+
+.yongdusan img {
+  display: block;
+  width: 100%;
+  border-radius: 28px;
+  margin-top: 48px;
+}
+
+.yongdusan ol {
+  font-weight: bold;
+  font-size: 28px;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.yongdusan p {
+  margin-left: -40px;
+  margin-bottom: 4px;
+}
+
+.yongdusan p + p {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.yongdusan ul {
+  font-size: 16px;
+  margin-left: -20px;
+  color: #591B98;
+  list-style-type: disc;
+}
+
+.yongdusan ul + ul{
+  font-size: 16px;
+  margin-left: -20px;
+  color: #E5245E;
+  list-style-type: disc;
+}
+
+.yongdusan ul + ul{
+  font-size: 16px;
+  margin-left: -20px;
+  color: #E95E10;
+  list-style-type: disc;
+}
+
+footer {
+  color: #333333;
+  text-align: center;
+  padding-bottom: 48px;
+}
+
+footer img {
+  vertical-align: middle;
 }
