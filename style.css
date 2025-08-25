@@ -1,26 +1,15 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 :root {
   font-family: "Open Sans", sans-serif;
 }
 
 body {
   background-color: #F5F4F0;
+  margin: 0;
+  padding: 0;
 }
-/* 
-.bg-color {
-  background-color: #F5F4F0;
-  border-top-right-radius: 28px;
-  border-top-left-radius: 28px;
-} */
 
 #page {
-  margin: 88px;
-  padding: 88px 80px auto 80px;
+  padding: 88px;
 }
 
 h1 {
