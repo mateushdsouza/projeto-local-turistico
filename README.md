@@ -1,19 +1,34 @@
-<h1 align="center"> Local Turistico </h1>
+# Local Turístico — Busan
 
-<p align="center">
-  Primeiro projeto desenvolvido com os conhecimentos adquiridos no primeiro módulo do curso Fullstack da Rocketseat.<br>
-  <strong>O objetivo deste projeto é trabalhar os conceitos de HTML e CSS.</strong>
-</p>
-<br>
+Página informativa sobre Busan, na Coreia do Sul, com destinos, imagens e textos. Exercício do curso Fullstack da Rocketseat.
 
-## 🚀 Tecnologias
+## Tecnologias
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+HTML e CSS.
 
-- HTML e CSS
-- Git e Github
-- Figma
+## Como visualizar
 
-## 💻 Projeto
+```sh
+git clone https://github.com/mateushdsouza/projeto-local-turistico.git
+cd projeto-local-turistico
+```
 
-Esta página traz informações de uma viagem para Busan na Coreia do Sul.
+Abra [index.html](index.html) no navegador. Não é necessário instalar dependências. Fontes externas, quando utilizadas, precisam de internet.
+
+## Organização
+
+- [index.html](index.html): estrutura da página.
+- [style.css](style.css): estilos.
+- [assets/](assets/): imagens e ícones.
+
+## Estado atual e limitações
+
+Não possui reservas, busca ou serviços de viagem.
+
+## Aprendizado
+
+Estruturação de conteúdo em HTML, organização de estilos e composição visual. A presença de uma interface não representa um serviço completo em produção.
+
+## Créditos
+
+Implementação de estudo mantida por [Mateus Henrique de Souza](https://github.com/mateushdsouza). Imagens, marcas e materiais de referência mantêm a autoria de seus respectivos titulares.
