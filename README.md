@@ -1,12 +1,19 @@
 # Local Turístico — Busan
 
+## Acessar no navegador
+
+**[Abrir o projeto](https://mateushdsouza.github.io/projeto-local-turistico/)**
+
+Não é necessário clonar o repositório, instalar ferramentas ou baixar arquivos para visualizar a versão publicada.
+
+
 Página informativa sobre Busan, na Coreia do Sul, com destinos, imagens e textos. Exercício do curso Fullstack da Rocketseat.
 
 ## Tecnologias
 
 HTML e CSS.
 
-## Como visualizar
+## Desenvolvimento local (opcional)
 
 ```sh
 git clone https://github.com/mateushdsouza/projeto-local-turistico.git
